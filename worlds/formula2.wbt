@@ -1,0 +1,377 @@
+#VRML_SIM R2025b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/e3cbdc5caa2e94c74e46ac3611db4a4a5f3c520e/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/e3cbdc5caa2e94c74e46ac3611db4a4a5f3c520e/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/e3cbdc5caa2e94c74e46ac3611db4a4a5f3c520e/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  title "Zeus Car Line Follower"
+}
+Viewpoint {
+  orientation -0.3100474953302014 -0.3625864999051313 0.8788638010101536 4.7398068968388625
+  position 0.3811709465981209 3.9200117465405957 3.7876378788175646
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+  luminosity 2
+}
+RectangleArena {
+  floorSize 8 8
+  floorTileSize 3 3
+  floorAppearance PBRAppearance {
+    baseColor 0.95 0.95 0.95
+    roughness 1
+    metalness 0
+  }
+}
+Solid {
+  translation 0 -1.009 6.74634e-14
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_bottom"
+}
+Solid {
+  translation 2.99 -1.009 6.74634e-14
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_bottom(1)"
+}
+Solid {
+  translation 0 0.491 3.67318e-08
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_top"
+}
+Solid {
+  translation 1.03 2.301 6.68508e-06
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_top(3)"
+}
+Solid {
+  translation 0.642308 1.95686 5.22857e-06
+  rotation -0.8628565621288802 0.3574058186283875 0.35740681862788 -1.7177753071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1 0.001 0.05
+      }
+    }
+  ]
+  name "track_top(4)"
+}
+Solid {
+  translation 1.9884 1.2779 1.99396e-06
+  rotation 0.9351132545462786 0.25056206820525934 0.25056306820553154 1.63784
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_top(1)"
+}
+Solid {
+  translation 1.53819 1.59768 5.15034e-06
+  rotation 0.4769070975158272 -0.6215121270840159 -0.6215161270848338 2.25159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 1.45 0.001 0.05
+      }
+    }
+  ]
+  name "track_top(2)"
+}
+Solid {
+  translation -0.7 -0.259 -9.55032e-07
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.001 1.45
+      }
+    }
+  ]
+  name "track_left"
+}
+Solid {
+  translation 0.7 -0.259 -9.55036e-07
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.001 1.45
+      }
+    }
+  ]
+  name "track_right"
+}
+Solid {
+  translation 3.69 -0.259 -9.55036e-07
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.001 1.45
+      }
+    }
+  ]
+  name "track_right(1)"
+}
+Solid {
+  translation 2.6 2.361 8.66873e-06
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.001 1.45
+      }
+    }
+  ]
+  name "track_right(3)"
+}
+Solid {
+  translation 2.24 -1.709 -6.28093e-06
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.001 1.45
+      }
+    }
+  ]
+  name "track_right(2)"
+}
+Robot {
+  translation 0.7 0.5 0.04
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Camera {
+      translation 0.11722 0 0.0103825
+      rotation 0 1 0 1.1236
+      children [
+        Shape {
+          appearance PBRAppearance {
+          }
+          geometry Box {
+            size 0.01 0.01 0.01
+          }
+        }
+      ]
+      boundingObject Box {
+        size 0.01 0.01 0.01
+      }
+      fieldOfView 1.5
+      width 320
+      height 320
+      far 3
+    }
+    DEF BODY Shape {
+      appearance PBRAppearance {
+        baseColor 0.917647 0.145098 0.145098
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.1 0.05
+      }
+    }
+    DEF WHEEL1 HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0.05 0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel1"
+        }
+      ]
+      endPoint Solid {
+        translation 0.05 0.06 0
+        rotation 1 3.198500127377261e-11 -3.198562930960263e-11 1.5707999999999984
+        children [
+          DEF WHEEL Shape {
+            appearance PBRAppearance {
+              baseColor 0.305882 0.898039 0.25098
+              baseColorMap ImageTexture {
+                url [
+                  "../../../Downloads/red_brick_wall.jpg"
+                ]
+              }
+              roughness 1
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+              subdivision 24
+            }
+          }
+        ]
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+      }
+    }
+    DEF WHEEL2 HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0.05 -0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel2"
+        }
+      ]
+      endPoint Solid {
+        translation 0.05 -0.06 0
+        rotation 1 1.9491091984743994e-10 -1.9491201891014245e-10 1.570799999999999
+        children [
+          USE WHEEL
+        ]
+        name "solid(1)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+      }
+    }
+    DEF WHEEL3 HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor -0.05 0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel3"
+        }
+      ]
+      endPoint Solid {
+        translation -0.05 0.06 0
+        rotation 1 -3.060777365166867e-10 3.060788355793892e-10 1.5708000000000004
+        children [
+          USE WHEEL
+        ]
+        name "solid(2)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+      }
+    }
+    DEF WHEEL4 HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor -0.05 -0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel4"
+        }
+      ]
+      endPoint Solid {
+        translation -0.05 -0.06 0
+        rotation 1 -1.4366296060417895e-10 1.4366335312657274e-10 1.5707999999999995
+        children [
+          USE WHEEL
+        ]
+        name "solid(3)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+      }
+    }
+  ]
+  boundingObject USE BODY
+  physics Physics {
+    density -1
+    mass 1
+  }
+  controller "autonomous_drive"
+  supervisor TRUE
+}
